@@ -21,7 +21,9 @@ Screenshots of all users from ec2.
 I have implemented all the necessary parts of the projects. 
 
 **Section 4:**
+
 https://youtu.be/7kkegMqaPLU
+
 **Section 5:**
 1)What happens when an instance stops running? 
 When an instance is stopped we can treat it like a root volume, and it can be modified, like updating software. When an instance is stopped, AWS shuts it down. They will not charge for a stopped instance, but when an instance that is stopped is started again, they charge you for a whole minute. For instance, if you only start a stopped instance for thirty seconds, you will still be charged for a minute. But, if you use it for three minutes, you will only be charged for three minutes. 
